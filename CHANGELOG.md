@@ -3,3 +3,4 @@
 - 2026-06-29: refactor contract for gas efficiency
 - 2026-07-02: add security notes
 - 2026-07-02: style landing page
+- 2026-07-02: style landing page
