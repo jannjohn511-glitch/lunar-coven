@@ -4,3 +4,4 @@
 - 2026-07-02: add security notes
 - 2026-07-02: style landing page
 - 2026-07-02: style landing page
+- 2026-07-03: improve error handling in deploy script
