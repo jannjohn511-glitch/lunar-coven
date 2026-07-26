@@ -5,3 +5,4 @@
 - 2026-07-02: style landing page
 - 2026-07-02: style landing page
 - 2026-07-03: improve error handling in deploy script
+- 2026-07-26: add events for tracking
