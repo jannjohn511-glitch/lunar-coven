@@ -11,3 +11,4 @@
 - 2026-07-27: tweak gas limits in config
 - 2026-07-29: add whitelist merkle verification
 - 2026-07-29: add opensea metadata fields
+- 2026-07-30: update contract compiler
